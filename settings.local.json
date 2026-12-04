@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\CMO\\\\Code\\\\images\" -Force)",
+      "PowerShell(Copy-Item \"C:\\\\Users\\\\CMO\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\4a7a3a6425a4dadd\\\\cca1853a-fda6-4de1-ace2-fb6f5834aba5\\\\images\\\\2.jpg\" \"C:\\\\Users\\\\CMO\\\\Code\\\\images\\\\hagimit.jpg\" -Force)",
+      "PowerShell(Copy-Item \"C:\\\\Users\\\\CMO\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\4a7a3a6425a4dadd\\\\cca1853a-fda6-4de1-ace2-fb6f5834aba5\\\\images\\\\3.jpg\" \"C:\\\\Users\\\\CMO\\\\Code\\\\images\\\\talicud.jpg\" -Force)",
+      "PowerShell(Copy-Item \"C:\\\\Users\\\\CMO\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\4a7a3a6425a4dadd\\\\cca1853a-fda6-4de1-ace2-fb6f5834aba5\\\\images\\\\4.jpg\" \"C:\\\\Users\\\\CMO\\\\Code\\\\images\\\\hagimit.jpg\" -Force)",
+      "PowerShell(Copy-Item \"C:\\\\Users\\\\CMO\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\4a7a3a6425a4dadd\\\\cca1853a-fda6-4de1-ace2-fb6f5834aba5\\\\images\\\\5.jpg\" \"C:\\\\Users\\\\CMO\\\\Code\\\\images\\\\hero-bg.jpg\" -Force)"
+    ]
+  }
+}
